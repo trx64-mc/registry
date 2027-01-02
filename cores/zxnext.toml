@@ -6,15 +6,15 @@ maintainer = "Jondalar"
 repository = "trx64-mc/sinclair"
 
 [t50]
-version = "0.7.0"
-url = "https://github.com/trx64-mc/sinclair/releases/download/zxnext-v0.7.0/zxnext.cor"
-size = 3413108
-sha256 = "cca6a03d687172a54ce3caf7b4e079147811467df88089320a86cdbb7188937b"
+version = "0.8.0"
+url = "https://github.com/trx64-mc/sinclair/releases/download/zxnext-v0.8.0/zxnext.cor"
+size = 3422780
+sha256 = "846d76396acb4ed84054a376c541f095b5691682834fcc511143a3236906441e"
 idcode = "0362c093"
 
 [t100]
-version = "0.7.0"
-url = "https://github.com/trx64-mc/sinclair/releases/download/zxnext-v0.7.0/zxnext_100T.cor"
-size = 4713930
-sha256 = "abe67cbaf01444b6a3dc27f6b341e11c1307a765508f8524997220dad5e61c28"
+version = "0.8.0"
+url = "https://github.com/trx64-mc/sinclair/releases/download/zxnext-v0.8.0/zxnext_100T.cor"
+size = 4723602
+sha256 = "4093555ac77d695376e5de7e1d48207d2f1d952aa535a8cbcdf11d30c1ee64ce"
 idcode = "03631093"
