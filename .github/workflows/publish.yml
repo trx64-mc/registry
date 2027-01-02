@@ -63,13 +63,18 @@ jobs:
           gh release view index >/dev/null 2>&1 || gh release create index --title "Index" --latest=false --notes "index-t50.json and index-t100.json, rebuilt on every push to the default branch."
           for f in index-t50.json index-t100.json; do cp "out/$f" "out/$f.new"; done
           gh release upload index out/index-t50.json.new out/index-t100.json.new --clobber
+          api() {   # GitHub sometimes answers with an empty body: between the delete and the rename that left no index for the board (2027-01-02)
+            for i in 1 2 3 4 5; do gh api "$@" && return 0; sleep $((i * 2)); done
+            return 1
+          }
           for f in index-t50.json index-t100.json; do
-            assets=$(gh api "repos/$GITHUB_REPOSITORY/releases/tags/index" --jq '.assets')
+            assets=$(api "repos/$GITHUB_REPOSITORY/releases/tags/index" --jq '.assets')
             old=$(jq -r --arg n "$f" '.[] | select(.name == $n) | .id' <<<"$assets")
             new=$(jq -r --arg n "$f.new" '.[] | select(.name == $n) | .id' <<<"$assets")
             [ -n "$new" ] || { echo "upload of $f.new missing"; exit 1; }
-            [ -z "$old" ] || gh api -X DELETE "repos/$GITHUB_REPOSITORY/releases/assets/$old"
-            gh api -X PATCH "repos/$GITHUB_REPOSITORY/releases/assets/$new" -f name="$f" >/dev/null
+            # a delete that went through with a broken answer fails when repeated; the rename below finds out whether the old file is gone
+            [ -z "$old" ] || gh api -X DELETE "repos/$GITHUB_REPOSITORY/releases/assets/$old" || echo "delete of the old $f: no clean answer"
+            api -X PATCH "repos/$GITHUB_REPOSITORY/releases/assets/$new" -f name="$f" >/dev/null
           done
       # main takes changes only by pull request (ruleset "main"); its one bypass is the repository's deploy keys, and this step pushes with the
       # deploy key in README_DEPLOY_KEY (GitHub cannot list its own Actions app as a bypass). A deploy key push starts this workflow once more;
