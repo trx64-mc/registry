@@ -8,17 +8,17 @@ firmware = "fw-commodore"
 firmware_version = "1.2.1"
 
 [t50]
-version = "1.2.1s2p26"
-url = "https://github.com/jusii/prkl_ultimate/releases/download/v1.2.1s2p26/Prkl_1.2.1s2p26.txp"
-size = 1345372
-sha256 = "e50e21eed098daa20b54ff976899126ec6f1c77629e9aa291cdd2d1152bf4c2a"
+version = "1.2.1s2p27"
+url = "https://github.com/jusii/prkl_ultimate/releases/download/v1.2.1s2p27/Prkl_1.2.1s2p27.txp"
+size = 1348820
+sha256 = "e80ddbd153c8556730d8915e928b0700f84e4120ab85db2d0bf36f2c2e76620d"
 idcode = "0362c093"
 bitstream = "d481e39167d3cc464f7d7acea01304c53ba0156aff94784b4a1745828d4dc763"
 
 [t100]
-version = "1.2.1s2p26"
-url = "https://github.com/jusii/prkl_ultimate/releases/download/v1.2.1s2p26/Prkl_1.2.1s2p26.txp"
-size = 1345372
-sha256 = "e50e21eed098daa20b54ff976899126ec6f1c77629e9aa291cdd2d1152bf4c2a"
+version = "1.2.1s2p27"
+url = "https://github.com/jusii/prkl_ultimate/releases/download/v1.2.1s2p27/Prkl_1.2.1s2p27.txp"
+size = 1348820
+sha256 = "e80ddbd153c8556730d8915e928b0700f84e4120ab85db2d0bf36f2c2e76620d"
 idcode = "03631093"
 bitstream = "aef8a9da589b941cb52611dba902c76811f018e88d55d1b99dd69ae437905edc"
