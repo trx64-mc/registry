@@ -74,7 +74,7 @@ The organization's members (Alex, Mike, Rick) run the registry as a team; host e
 
 | Name | Id | Maintainer | State | Repository | Version | Runs on |
 |---|---|---|---|---|---|---|
-| prkl | `prkl` | [jusii](https://github.com/jusii) | maintained | [jusii/prkl_ultimate](https://github.com/jusii/prkl_ultimate) | 1.2.1s2p26 | Commodore firmware 1.2.1 |
+| prkl | `prkl` | [jusii](https://github.com/jusii) | maintained | [jusii/prkl_ultimate](https://github.com/jusii/prkl_ultimate) | 1.2.1s2p27 | Commodore firmware 1.2.1 |
 | prkl-next | `prkl-next` | [jusii](https://github.com/jusii) | experimental | [jusii/prkl_ultimate](https://github.com/jusii/prkl_ultimate) | 1.2.1s2p25n1 | Commodore firmware 1.2.1 |
 
 ### Host updates
