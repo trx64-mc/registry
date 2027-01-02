@@ -7,15 +7,15 @@ maintainer = "Jondalar"
 repository = "trx64-mc/exelvision"
 
 [t50]
-version = "0.2.0"
-url = "https://github.com/trx64-mc/exelvision/releases/download/exelvision-v0.2.0/exelvision.cor"
-size = 3370397
-sha256 = "8a9f1eab1b439592c46c3130441b5cd24d68f9e03414c13d9867e494b9b864b1"
+version = "0.3.0"
+url = "https://github.com/trx64-mc/exelvision/releases/download/exelvision-v0.3.0/exelvision.cor"
+size = 3380021
+sha256 = "3e5e9639b0e048c76ba87dc3be4dd39c62de9071974aaa144a68a4182d5b0e6b"
 idcode = "0362c093"
 
 [t100]
-version = "0.2.0"
-url = "https://github.com/trx64-mc/exelvision/releases/download/exelvision-v0.2.0/exelvision_100T.cor"
-size = 4624703
-sha256 = "0a1d621e14c5cfa98f032645f22001ba4c840af95abfb61bfc20d4810635e6d1"
+version = "0.3.0"
+url = "https://github.com/trx64-mc/exelvision/releases/download/exelvision-v0.3.0/exelvision_100T.cor"
+size = 4634327
+sha256 = "444fa02c2db45c535aca2d64304b4ad0ed0a820e24fd4906465141e010ffafbe"
 idcode = "03631093"
