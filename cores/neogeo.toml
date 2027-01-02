@@ -6,15 +6,15 @@ maintainer = "Jondalar"
 repository = "trx64-mc/neogeo"
 
 [t50]
-version = "0.4.0"
-url = "https://github.com/trx64-mc/neogeo/releases/download/neogeo-v0.4.0/neogeo.cor"
-size = 3312343
-sha256 = "42614fd71cecb294c00eda1c9ff8ae57b05db0f63ca778abd34b73f7f2627320"
+version = "0.5.0"
+url = "https://github.com/trx64-mc/neogeo/releases/download/neogeo-v0.5.0/neogeo.cor"
+size = 3321935
+sha256 = "00794ed17e605af1586fb7cb764f19c7408a88e1b3158bffdca0fdd82c645cc3"
 idcode = "0362c093"
 
 [t100]
-version = "0.4.0"
-url = "https://github.com/trx64-mc/neogeo/releases/download/neogeo-v0.4.0/neogeo_100T.cor"
-size = 4657153
-sha256 = "f03cab11bf17649dfc150b60f61456f1c3fe57629cf323168e3a2fc48a9b4d21"
+version = "0.5.0"
+url = "https://github.com/trx64-mc/neogeo/releases/download/neogeo-v0.5.0/neogeo_100T.cor"
+size = 4666745
+sha256 = "d341a20498fc0258b867af61cd52c2ba376fbd16a0b4fe2bbfb2f021c8df33bb"
 idcode = "03631093"
