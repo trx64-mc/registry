@@ -6,15 +6,15 @@ maintainer = "Jondalar"
 repository = "trx64-mc/gameboy"
 
 [t50]
-version = "0.5.0"
-url = "https://github.com/trx64-mc/gameboy/releases/download/gameboy-v0.5.0/gameboy.cor"
-size = 3390500
-sha256 = "0c9be634b8064dbfd3dba0f4617f40630b539ef8c01315f494e12dfe078586de"
+version = "0.6.0"
+url = "https://github.com/trx64-mc/gameboy/releases/download/gameboy-v0.6.0/gameboy.cor"
+size = 3400276
+sha256 = "09364ee35eb7c4bddb6589d0a10093d842c6d1983b93a19f0b98ec6cb9f4f892"
 idcode = "0362c093"
 
 [t100]
-version = "0.5.0"
-url = "https://github.com/trx64-mc/gameboy/releases/download/gameboy-v0.5.0/gameboy_100T.cor"
-size = 4619206
-sha256 = "545a4c6060bb15ffe0cdccf42c890e870656710850b91ba472527bcdde6dad05"
+version = "0.6.0"
+url = "https://github.com/trx64-mc/gameboy/releases/download/gameboy-v0.6.0/gameboy_100T.cor"
+size = 4628982
+sha256 = "b4969ff29e97128ed90b8598b052a0158aa08bdebef5efad22312c489c154cdd"
 idcode = "03631093"
