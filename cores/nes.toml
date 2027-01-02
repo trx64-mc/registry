@@ -6,15 +6,15 @@ maintainer = "Jondalar"
 repository = "trx64-mc/nintendo"
 
 [t50]
-version = "0.5.0"
-url = "https://github.com/trx64-mc/nintendo/releases/download/nes-v0.5.0/nes.cor"
-size = 3305360
-sha256 = "e369d7b25334e6041e3020750325722637a1b26f0f41665bda9c8d1147c29c4d"
+version = "0.6.0"
+url = "https://github.com/trx64-mc/nintendo/releases/download/nes-v0.6.0/nes.cor"
+size = 3315216
+sha256 = "23874c98883e5d7299ca442cd1169ddb7eefe76e9dd3a9f61a3c9b2ec388bf0a"
 idcode = "0362c093"
 
 [t100]
-version = "0.5.0"
-url = "https://github.com/trx64-mc/nintendo/releases/download/nes-v0.5.0/nes_100T.cor"
-size = 4518738
-sha256 = "cae86be48388db71afd789b0d7619e8b47035786f2932807bf35704828003af7"
+version = "0.6.0"
+url = "https://github.com/trx64-mc/nintendo/releases/download/nes-v0.6.0/nes_100T.cor"
+size = 4528594
+sha256 = "03cdfac44be90ecdd62d8cf54cc114d411cde01a26c574165701667fe649e434"
 idcode = "03631093"
