@@ -55,8 +55,8 @@ The organization's members (Alex, Mike, Rick) run the registry as a team; host e
 | Megadrive | `megadrive` | [zdooder](https://github.com/zdooder) | experimental | [zdooder/trx64u-megadrive](https://github.com/zdooder/trx64u-megadrive) | 0.1.0 | - |
 | MERIDIAN 816 | `meridian` | [Retro-Modern](https://github.com/Retro-Modern) | experimental | [Retro-Modern/MERIDIAN_Elite2](https://github.com/Retro-Modern/MERIDIAN_Elite2) | 2026.12.26 | - |
 | Microbee | `microbee` | [Mikey351AU](https://github.com/Mikey351AU) | experimental | [Mikey351AU/microbee-trx64u](https://github.com/Mikey351AU/microbee-trx64u) | 0.4.7 | - |
-| MSX | `msx` | [Jondalar](https://github.com/Jondalar) | experimental | [trx64-mc/msx](https://github.com/trx64-mc/msx) | 0.4.0 | 0.4.0 |
-| MSX2 | `msx2` | [Jondalar](https://github.com/Jondalar) | experimental | [trx64-mc/msx](https://github.com/trx64-mc/msx) | 0.4.0 | 0.4.0 |
+| MSX | `msx` | [Jondalar](https://github.com/Jondalar) | experimental | [trx64-mc/msx](https://github.com/trx64-mc/msx) | 0.5.0 | 0.5.0 |
+| MSX2 | `msx2` | [Jondalar](https://github.com/Jondalar) | experimental | [trx64-mc/msx](https://github.com/trx64-mc/msx) | 0.5.0 | 0.5.0 |
 | Nintendo Entertainment System | `nes` | [Jondalar](https://github.com/Jondalar) | experimental | [trx64-mc/nintendo](https://github.com/trx64-mc/nintendo) | 0.5.0 | 0.5.0 |
 | Octophonic 64 | `octo64` | [OldMan2525](https://github.com/OldMan2525) | experimental | [OldMan2525/octo64-trx64u](https://github.com/OldMan2525/octo64-trx64u) | - | 0.4.0 |
 | SNK Neo Geo | `neogeo` | [Jondalar](https://github.com/Jondalar) | experimental | [trx64-mc/neogeo](https://github.com/trx64-mc/neogeo) | 0.5.0 | 0.5.0 |
@@ -65,7 +65,7 @@ The organization's members (Alex, Mike, Rick) run the registry as a team; host e
 | TRX64U | `trx64u` | [Jondalar](https://github.com/Jondalar) | maintained | [Jondalar/TRX64-Ultimate](https://github.com/Jondalar/TRX64-Ultimate) | 0.4.5 | 0.4.5 |
 | TRX64UK | `trx64uk` | [Jondalar](https://github.com/Jondalar) | maintained | [Jondalar/TRX64-Ultimate-Kawari](https://github.com/Jondalar/TRX64-Ultimate-Kawari) | 0.4.0 | 0.4.0 |
 | Vectrex | `vectrex` | [OldMan2525](https://github.com/OldMan2525) | experimental | [OldMan2525/vectrex-trx64u](https://github.com/OldMan2525/vectrex-trx64u) | 0.4.0 | 0.4.0 |
-| VIC-20 | `vc20` | [Jondalar](https://github.com/Jondalar) | maintained | [trx64-mc/vc20](https://github.com/trx64-mc/vc20) | 0.11.0 | 0.11.0 |
+| VIC-20 | `vc20` | [Jondalar](https://github.com/Jondalar) | maintained | [trx64-mc/vc20](https://github.com/trx64-mc/vc20) | 0.12.0 | 0.12.0 |
 | ZX Spectrum 48K / 128K | `zx` | [Jondalar](https://github.com/Jondalar) | experimental | [trx64-mc/sinclair](https://github.com/trx64-mc/sinclair) | 0.7.0 | 0.7.0 |
 | ZX Spectrum Next | `zxnext` | [Jondalar](https://github.com/Jondalar) | experimental | [trx64-mc/sinclair](https://github.com/trx64-mc/sinclair) | 0.7.0 | 0.7.0 |
 | ZX80/ZX81 | `zx81` | [0x444454](https://github.com/0x444454) | experimental | [0x444454/zx81-trx64u](https://github.com/0x444454/zx81-trx64u) | 0.1.4 | - |
